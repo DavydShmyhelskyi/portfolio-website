@@ -10,9 +10,12 @@ Or
 
 Pages
 
-- `/` — Home / Portfolio landing
-- `/todo-list` — Todo app
-- `/lab4` — Lab 4
+- `/` — Home: about, links, ToolSnap card
+- `/experience` — Work experience and education
+- `/toolsnap` — ToolSnap project page (anchors: `#overview`, `#architecture`, `#tech-stack`, `#key-decisions`, `#usage-examples`, `#source-code`, `#status`)
+- `/todo-list` — Todo app (lab page, not linked from navigation)
+
+Screenshots for the ToolSnap page: see `SCREENSHOTS.md`.
 
 ---
 
