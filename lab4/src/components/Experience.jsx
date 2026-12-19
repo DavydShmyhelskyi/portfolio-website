@@ -1,11 +1,14 @@
 import { Box, Chip, Paper, Stack, Typography } from "@mui/material";
 import usePageTitle from "../hooks/usePageTitle";
-import { cases } from "../content/portfolio";
+import useScrollToHash from "../hooks/useScrollToHash";
+import { cases, howIWork } from "../content/portfolio";
 
 const tech = ["C#", ".NET Framework", "T-SQL", "SQL Server"];
 
 export default function Experience() {
   usePageTitle("Experience — Davyd Shmyhelskyi");
+  // Прямий перехід на картку за якорем (#grain-elevator тощо).
+  useScrollToHash();
 
   return (
     <Box sx={{ py: { xs: 3, md: 6 }, maxWidth: 960 }}>
@@ -26,7 +29,7 @@ export default function Experience() {
           ))}
         </Stack>
         <Typography>
-          Server-side business logic for IT-Enterprise ERP modules: Grain Elevator, Sowing Planning, Fleet Management and more. Documents, screen forms, data imports, statistical and tax reports.
+          I work on MASTER, an ERP product by IT-Enterprise, including its MASTER: Agro edition for agribusiness. I write server-side business logic: documents, screens, data imports and statutory reports. The work is reviewed by a mentor and delivered through the team's version control and release process.
         </Typography>
       </Paper>
 
@@ -34,25 +37,44 @@ export default function Experience() {
         <Typography id="cases" variant="h5" component="h2" gutterBottom>
           What I work on
         </Typography>
-        {/* TODO(Давид): додати конкретні деталі кейсів (складність, результат), без назв клієнтів і внутрішніх кодів */}
         <Box sx={{ display: "grid", gap: 3, gridTemplateColumns: { xs: "1fr", md: "1fr 1fr" } }}>
           {cases.map((c) => (
-            <Paper key={c.title} variant="outlined" sx={{ p: 3 }}>
-              <Typography variant="h6" component="h3" gutterBottom>
+            <Paper
+              key={c.id}
+              id={c.id}
+              variant="outlined"
+              component="article"
+              aria-labelledby={`${c.id}-title`}
+              sx={{ p: 3, scrollMarginTop: 96 }}
+            >
+              <Typography id={`${c.id}-title`} variant="h6" component="h3" gutterBottom>
                 {c.title}
               </Typography>
               <Typography variant="body2">
-                <strong>Context:</strong> {c.task}
+                <strong>Context:</strong> {c.context}
               </Typography>
               <Typography variant="body2" sx={{ mt: 1 }}>
                 <strong>What I did:</strong> {c.did}
               </Typography>
-              <Stack direction="row" useFlexGap flexWrap="wrap" spacing={1} sx={{ mt: 2 }}>
+              <Stack direction="row" useFlexGap flexWrap="wrap" spacing={1} sx={{ mt: 2 }} role="list" aria-label="Technologies">
                 {c.tech.map((t) => (
-                  <Chip key={t} label={t} size="small" />
+                  <Chip key={t} label={t} size="small" role="listitem" />
                 ))}
               </Stack>
             </Paper>
+          ))}
+        </Box>
+      </Box>
+
+      <Box component="section" aria-labelledby="how-i-work" sx={{ mt: 5 }}>
+        <Typography id="how-i-work" variant="h5" component="h2" gutterBottom>
+          How I work
+        </Typography>
+        <Box component="ul" sx={{ pl: 3, m: 0 }}>
+          {howIWork.map((t) => (
+            <Typography key={t} component="li" sx={{ mb: 1 }}>
+              {t}
+            </Typography>
           ))}
         </Box>
       </Box>
