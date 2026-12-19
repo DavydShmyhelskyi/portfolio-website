@@ -6,7 +6,7 @@ import AppRoutes from "./routes/AppRoutes";
 export default function App() {
   return (
     <ThemeProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
         <RootLayout>
           <AppRoutes />
         </RootLayout>

@@ -6,17 +6,23 @@ export const repos = [
   {
     name: "ToolSnap.Server",
     url: `${GITHUB_PROFILE}/ToolSnap.Server`,
-    what: "ASP.NET Core API, background workers (detection, notifications), PostgreSQL migrations, Docker Compose, integration tests and CI.",
+    tag: "ASP.NET Core · .NET 10",
+    what: "API, background workers (detection, notifications), PostgreSQL migrations, Docker Compose, integration tests and CI.",
+    private: true,
   },
   {
     name: "ToolSnap.AdminReact",
     url: `${GITHUB_PROFILE}/ToolSnap.AdminReact`,
-    what: "Web admin panel: React, react-admin and MUI, Ukrainian and English UI, unit tests.",
+    tag: "React 19 · react-admin",
+    what: "Web admin panel with Ukrainian and English UI, maps, Excel import and unit tests.",
+    private: true,
   },
   {
     name: "ToolSnap.Flutter",
     url: `${GITHUB_PROFILE}/ToolSnap.Flutter`,
+    tag: "Flutter · Android",
     what: "Mobile app for workers: camera, geolocation, local PIN lock, offline queue, push notifications.",
+    private: true,
   },
 ];
 
@@ -86,15 +92,14 @@ export const decisions = [
 
 // Місця для скріншотів: імена файлів лежать у src/assets/toolsnap/.
 export const adminShots = [
-  { file: "admin-01-overview.png", alt: "Admin panel overview page with statistics and the attention block", caption: "Overview: current statistics and a block with actions that need attention." },
-  { file: "admin-02-tools.png", alt: "List of tools in the admin panel with filters", caption: "Tool register with filters by type, brand and status." },
-  { file: "admin-03-assignments.png", alt: "History of tool take and return records", caption: "History of who took and returned which tool, and when." },
-  { file: "admin-04-attention.png", alt: "Attention flags of different severity with review buttons", caption: "Attention flags (location, recognition, time gap) waiting for an administrator's review." },
-  { file: "admin-05-photo-session.png", alt: "Photo session with uploaded photos and recognized tools", caption: "A photo session: the photos taken by a worker and what Gemini recognized on them." },
-  { file: "admin-06-locations-map.png", alt: "Map with tool storage locations", caption: "Locations on a map, used for the server-side distance check." },
-  { file: "admin-07-overdue-report.png", alt: "Report of tools that were not returned on time", caption: "Report of tools that are overdue for return." },
-  { file: "admin-08-vehicles.png", alt: "Vehicle list with plates and statuses", caption: "Fleet module: vehicles with their status and assignments." },
-  { file: "admin-09-import.png", alt: "Excel import page with a preview of rows", caption: "Importing data from an Excel file with a row-by-row preview." },
+  { file: "admin-01-overview.png", alt: "Admin panel overview: counters for tools, open check-outs, overdue items and inventory value", caption: "Overview: tools, open check-outs, overdue items, inventory value and a block of items that need attention." },
+  { file: "admin-02-tools.png", alt: "Tool register with serial numbers, models, statuses and who holds each tool", caption: "Tool register: model, status, availability and who currently holds each tool." },
+  { file: "admin-03-assignments.png", alt: "List of check-outs and returns with state and return deadline", caption: "Check-outs and returns: state, employee, deadline." },
+  { file: "admin-04-photo-sessions.png", alt: "List of capture sessions with employee, tool and coordinates", caption: "Capture sessions: every take and return with employee, item, coordinates and time." },
+  { file: "admin-05-locations-map.png", alt: "Map with tool storage locations and a table of sites and warehouses", caption: "Locations on a map, used for the server-side distance check." },
+  { file: "admin-06-overdue-report.png", alt: "Report of overdue check-outs grouped by employee", caption: "Overdue report grouped by employee." },
+  { file: "admin-07-vehicles.png", alt: "Vehicle list with plates, status and driver", caption: "Fleet module: vehicles with status, assignment and driver." },
+  { file: "admin-08-import.png", alt: "Excel import page with a five-step flow", caption: "Excel import for tools, locations, workers and vehicles." },
 ];
 
 export const mobileShots = [

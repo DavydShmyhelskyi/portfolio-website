@@ -1,47 +1,30 @@
-(Simple portfolio shell built from the original Todo app)
+# Portfolio site
 
-Getting started
+Vite + React 19 + Material UI 5 + React Router 6.
 
-- Install deps: `npm install`
-- Run dev server: `npm run dev`
+## Commands
 
-Or 
-`https://react-lab4-mu.vercel.app/`
+```bash
+npm ci            # install dependencies
+npm run dev       # development server
+npm run lint      # ESLint
+npm run build     # production build in dist/
+npm run preview   # serve the production build
+```
 
-Pages
+`VITE_BASE` sets the public base path. It is empty by default (site served from `/`); the GitHub Pages workflow sets it to `/<repository-name>/`.
 
-- `/` — Home: about, links, ToolSnap card
-- `/experience` — Work experience and education
-- `/toolsnap` — ToolSnap project page (anchors: `#overview`, `#architecture`, `#tech-stack`, `#key-decisions`, `#usage-examples`, `#source-code`, `#status`)
-- `/todo-list` — Todo app (lab page, not linked from navigation)
+## Pages
 
-Screenshots for the ToolSnap page: see `SCREENSHOTS.md`.
+| Route | Content |
+|---|---|
+| `/` | Introduction, links, hard and soft skills, projects |
+| `/experience` | Work experience and education |
+| `/toolsnap` | ToolSnap: source code, overview, architecture, tech stack, key decisions, usage examples, status |
+| `/todo-list` | Early lab exercise, not linked from the navigation |
 
----
+## Content
 
-## Component (UI) tree
-
-![Component Tree](ComponentTree.drawio.png)
-
-## Архітектурні рішення
-
-- **UI:** React (функціональні компоненти + хуки).
-- **Маршрутизація:** React Router DOM (`Routes`, `Route`, `Navigate`).
-- **Стан додатку:** Zustand для глобального стану тудушок (fetch, add, delete, toggle, edit).
-- **Логіка:** поєднання кастомного hook'а `useTodos` та `useTodoStore` для відокремлення бізнес-логіки від презентаційних компонентів.
-- **Data fetching:** прямі запити до `https://dummyjson.com/todos` з простими пагінацією та оптимістичними оновленнями (toggle).
-- **Оптимізації:** використано `React.memo`, `useMemo`, `useCallback` для мінімізації повторних рендерів.
-
-## Вибір компонентної бібліотеки
-
-- Використано **Material UI (MUI)**: 
-  - Швидка розмітка та готові доступні компоненти (AppBar, Button, List, Paper тощо).
-  - Вбудована підтримка тем (light/dark) через `createTheme` та `ThemeProvider`.
-
-
-## Додаткові відомості
-
-- Технічний стек: **React**, **Vite**, **Zustand**, **React Router**, **Material UI**.
-- API: використовується `https://dummyjson.com` як тестове API для задач.
-- Файлова структура основних файлів: `src/components`, `src/hooks`, `src/stores`, `src/theme`, `src/routes`, `src/layouts`.
-
+- Texts and data: `src/content/` (`toolsnap.js`, `portfolio.js`).
+- ToolSnap screenshots: `src/assets/toolsnap/`. File names are listed in `src/content/toolsnap.js`; in production only existing files are shown, in `npm run dev` missing ones appear as placeholders.
+- `vercel.json` keeps direct links working if the site is also deployed to Vercel.

@@ -1,4 +1,6 @@
-import { Box, Link, Paper, Table, TableBody, TableCell, TableContainer, TableHead, TableRow, Typography } from "@mui/material";
+import { Box, Button, Chip, Link, Paper, Table, TableBody, TableCell, TableContainer, TableHead, TableRow, Typography } from "@mui/material";
+import GitHubIcon from "@mui/icons-material/GitHub";
+import LockOutlinedIcon from "@mui/icons-material/LockOutlined";
 import ArchitectureDiagram from "./ArchitectureDiagram";
 import Gallery from "./Gallery";
 import usePageTitle from "../hooks/usePageTitle";
@@ -7,12 +9,12 @@ import { adminShots, decisions, githubProfile, mobileShots, repos, stack, status
 import { visibleShots } from "../content/screenshots";
 
 const sections = [
+  ["source-code", "Source code"],
   ["overview", "Overview"],
   ["architecture", "Architecture"],
   ["tech-stack", "Tech stack"],
   ["key-decisions", "Key decisions"],
   ["usage-examples", "Usage examples"],
-  ["source-code", "Source code"],
   ["status", "Status"],
 ];
 
@@ -52,6 +54,39 @@ export default function ToolSnap() {
           </Link>
         ))}
       </Box>
+
+      <Section id="source-code" title="Source code">
+        <Box sx={{ display: "grid", gap: 2, gridTemplateColumns: { xs: "1fr", md: "repeat(3, 1fr)" } }}>
+          {repos.map((r) => (
+            <Paper key={r.name} variant="outlined" sx={{ p: 2.5, display: "flex", flexDirection: "column", borderColor: "primary.main", borderWidth: 2 }}>
+              <Typography variant="h6" component="h3">
+                {r.name}
+              </Typography>
+              <Typography variant="body2" color="text.secondary" gutterBottom>
+                {r.tag}
+              </Typography>
+              <Typography variant="body2" sx={{ flexGrow: 1 }}>
+                {r.what}
+              </Typography>
+              <Box sx={{ mt: 2, display: "flex", alignItems: "center", flexWrap: "wrap", gap: 1 }}>
+                <Button variant="contained" component="a" href={r.url} target="_blank" rel="noreferrer" startIcon={<GitHubIcon />}>
+                  Open on GitHub
+                </Button>
+                {r.private && <Chip size="small" icon={<LockOutlinedIcon />} label="Private repository" />}
+              </Box>
+            </Paper>
+          ))}
+        </Box>
+        {/* TODO(Давид): репозиторії приватні; підтвердити, чи доступ дається за запитом, або зробити їх публічними */}
+        <Typography variant="body2" color="text.secondary" sx={{ mt: 2 }}>
+          The repositories are private for now. Access for reviewers is available on request.{" "}
+          More of my code is on{" "}
+          <Link href={githubProfile} target="_blank" rel="noreferrer">
+            my GitHub profile
+          </Link>
+          .
+        </Typography>
+      </Section>
 
       <Section id="overview" title="Overview">
         <Box sx={{ maxWidth: 820 }}>
@@ -139,25 +174,6 @@ export default function ToolSnap() {
         )}
         <Gallery title="Admin panel (browser)" shots={adminShots} />
         <Gallery title="Mobile app (Android)" shots={mobileShots} phone />
-      </Section>
-
-      <Section id="source-code" title="Source code">
-        <Box component="ul" sx={{ pl: 3, maxWidth: 820 }}>
-          {repos.map((r) => (
-            <li key={r.name}>
-              <Link href={r.url} target="_blank" rel="noreferrer">
-                {r.name}
-              </Link>
-              : {r.what}
-            </li>
-          ))}
-        </Box>
-        <Typography>
-          GitHub profile:{" "}
-          <Link href={githubProfile} target="_blank" rel="noreferrer">
-            {githubProfile}
-          </Link>
-        </Typography>
       </Section>
 
       <Section id="status" title="Status">
