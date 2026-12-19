@@ -1,6 +1,5 @@
-import { Box, Button, Chip, Link, Paper, Table, TableBody, TableCell, TableContainer, TableHead, TableRow, Typography } from "@mui/material";
+import { Box, Button, Link, Paper, Table, TableBody, TableCell, TableContainer, TableHead, TableRow, Typography } from "@mui/material";
 import GitHubIcon from "@mui/icons-material/GitHub";
-import LockOutlinedIcon from "@mui/icons-material/LockOutlined";
 import ArchitectureDiagram from "./ArchitectureDiagram";
 import Gallery from "./Gallery";
 import usePageTitle from "../hooks/usePageTitle";
@@ -72,15 +71,12 @@ export default function ToolSnap() {
                 <Button variant="contained" component="a" href={r.url} target="_blank" rel="noreferrer" startIcon={<GitHubIcon />}>
                   Open on GitHub
                 </Button>
-                {r.private && <Chip size="small" icon={<LockOutlinedIcon />} label="Private repository" />}
               </Box>
             </Paper>
           ))}
         </Box>
-        {/* TODO(Давид): репозиторії приватні; підтвердити, чи доступ дається за запитом, або зробити їх публічними */}
         <Typography variant="body2" color="text.secondary" sx={{ mt: 2 }}>
-          The repositories are private for now. Access for reviewers is available on request.{" "}
-          More of my code is on{" "}
+          All three repositories are public. More of my code is on{" "}
           <Link href={githubProfile} target="_blank" rel="noreferrer">
             my GitHub profile
           </Link>

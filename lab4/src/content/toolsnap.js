@@ -8,21 +8,18 @@ export const repos = [
     url: `${GITHUB_PROFILE}/ToolSnap.Server`,
     tag: "ASP.NET Core · .NET 10",
     what: "API, background workers (detection, notifications), PostgreSQL migrations, Docker Compose, integration tests and CI.",
-    private: true,
   },
   {
     name: "ToolSnap.AdminReact",
     url: `${GITHUB_PROFILE}/ToolSnap.AdminReact`,
     tag: "React 19 · react-admin",
     what: "Web admin panel with Ukrainian and English UI, maps, Excel import and unit tests.",
-    private: true,
   },
   {
     name: "ToolSnap.Flutter",
     url: `${GITHUB_PROFILE}/ToolSnap.Flutter`,
     tag: "Flutter · Android",
     what: "Mobile app for workers: camera, geolocation, local PIN lock, offline queue, push notifications.",
-    private: true,
   },
 ];
 
