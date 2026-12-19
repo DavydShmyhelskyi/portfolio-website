@@ -46,7 +46,7 @@ export const stack = [
     rows: [
       ["UI", "React 19, react-admin 5.14, Material UI 7"],
       ["Tooling", "Vite 7, React Router 7, Vitest 5"],
-      ["Maps and files", "Leaflet 1.9 with react-leaflet 5; Excel import in the browser (xlsx)"],
+      ["Maps and files", "Leaflet 1.9 with react-leaflet 5; Excel import in the browser (ExcelJS, xlsx)"],
       ["Language", "Ukrainian and English interface"],
     ],
   },
