@@ -54,7 +54,7 @@ export default function Home() {
             Middle C# / .NET Developer
           </Typography>
           <Typography sx={{ mt: 2, maxWidth: 680, fontSize: "1.05rem" }}>
-            I am a back-end developer at IT-Enterprise, where I write server-side business logic for ERP modules in C# and T-SQL. Outside of work I build ToolSnap, a tool and vehicle inventory system with an ASP.NET Core server, a React admin panel and a Flutter mobile app. I study Computer Science at the National University of Ostroh Academy.
+            I am a back-end developer at IT-Enterprise, where I write server-side business logic in C# and T-SQL for MASTER, the company's ERP product, including its MASTER: Agro edition. Outside of work I build ToolSnap, a tool and vehicle inventory system with an ASP.NET Core server, a React admin panel and a Flutter mobile app. I study Computer Science at the National University of Ostroh Academy.
           </Typography>
 
           <Stack component="nav" aria-label="Profiles" direction="row" useFlexGap flexWrap="wrap" spacing={1.5} sx={{ mt: 3 }}>
@@ -70,7 +70,7 @@ export default function Home() {
             <Button variant="outlined" size="large" component="a" href="https://github.com/DavydShmyhelskyi" target="_blank" rel="noreferrer" startIcon={<GitHubIcon />}>
               GitHub
             </Button>
-            <Button variant="outlined" size="large" component="a" href="https://www.linkedin.com/in/david-shmyhelskyi-705764344" target="_blank" rel="noreferrer" startIcon={<LinkedInIcon />}>
+            <Button variant="outlined" size="large" component="a" href="https://www.linkedin.com/in/davyd-shmyhelskyi-705764344/" target="_blank" rel="noreferrer" startIcon={<LinkedInIcon />}>
               LinkedIn
             </Button>
             {/* TODO(Давид): додати посилання на Telegram, у поточному сайті його немає */}
