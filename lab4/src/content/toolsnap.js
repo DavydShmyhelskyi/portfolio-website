@@ -93,6 +93,9 @@ export const decisions = [
 // Місця для скріншотів: імена файлів лежать у src/assets/toolsnap/.
 export const adminShots = [
   { file: "admin-01-overview.png", alt: "Admin panel overview: counters for tools, open check-outs, overdue items and inventory value", caption: "Overview: tools, open check-outs, overdue items, inventory value and a block of items that need attention." },
+  { file: "admin-09-company-stats.png", alt: "Company statistics: active employees, check-outs and returns in a period, average holding time, open debts and a daily trend", caption: "Company statistics for a chosen period: activity, average holding time, open debts and daily trend." },
+  { file: "admin-10-employee-stats.png", alt: "Employee statistics table with check-outs, returns, overdue items, average time and debt", caption: "Per-employee statistics: check-outs, returns, overdue items, average holding time, debt." },
+  { file: "admin-11-fleet-stats.png", alt: "Fleet overview: equipment units, fuel this month, expiring documents and service due soon", caption: "Fleet overview: units, fuel spend, expiring documents, service due soon." },
   { file: "admin-02-tools.png", alt: "Tool register with serial numbers, models, statuses and who holds each tool", caption: "Tool register: model, status, availability and who currently holds each tool." },
   { file: "admin-03-assignments.png", alt: "List of check-outs and returns with state and return deadline", caption: "Check-outs and returns: state, employee, deadline." },
   { file: "admin-04-photo-sessions.png", alt: "List of capture sessions with employee, tool and coordinates", caption: "Capture sessions: every take and return with employee, item, coordinates and time." },
@@ -110,6 +113,7 @@ export const mobileShots = [
   { file: "mobile-05-map.png", alt: "Map with markers of tool storage locations", caption: "Map of locations." },
   { file: "mobile-06-vehicles.png", alt: "Fleet screen with a vehicle and actions: refuel, report damage, transfer, return", caption: "Fleet: refuelling, damage report, transfer and return of a vehicle." },
   { file: "mobile-07-history.png", alt: "History of actions with takes, returns and transfers and their statuses", caption: "History of takes, returns and transfers with their statuses." },
+  { file: "mobile-10-profile.png", alt: "Profile screen with role, theme, language and quick sign-in settings", caption: "Profile: role, theme, language (Ukrainian or English), PIN change." },
   { file: "mobile-08-pin-lock.png", alt: "PIN code lock screen with a numeric keypad", caption: "Local PIN lock that opens the app." },
   { file: "mobile-09-notifications.png", alt: "Notifications list with two incoming transfer requests", caption: "Notifications: incoming transfer requests." },
 ];

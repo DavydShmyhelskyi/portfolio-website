@@ -1,3 +1,4 @@
+import { alpha } from "@mui/material/styles";
 import { Avatar, Box, Button, Chip, Link, Paper, Stack, Typography } from "@mui/material";
 import GitHubIcon from "@mui/icons-material/GitHub";
 import LinkedInIcon from "@mui/icons-material/LinkedIn";
@@ -34,21 +35,22 @@ export default function Home() {
           gap: { xs: 3, md: 6 },
           p: { xs: 3, md: 6 },
           borderRadius: 4,
-          color: "#fff",
-          background: "linear-gradient(135deg, #1e2a78 0%, #3446b8 55%, #0f766e 120%)",
+          border: "2px solid",
+          borderColor: (t) => alpha(t.palette.primary.main, 0.6),
+          bgcolor: (t) => alpha(t.palette.primary.main, 0.08),
         }}
       >
         <Avatar
           alt="Davyd Shmyhelskyi"
           src={myPhoto}
-          sx={{ width: 150, height: 150, border: "4px solid rgba(255,255,255,0.85)" }}
+          sx={{ width: 150, height: 150, border: "3px solid", borderColor: "primary.main" }}
           imgProps={{ width: 150, height: 150 }}
         />
         <Box sx={{ flex: "1 1 320px" }}>
           <Typography id="hero" variant="h2" component="h1" sx={{ fontSize: { xs: "2.2rem", md: "3.2rem" } }}>
             Davyd Shmyhelskyi
           </Typography>
-          <Typography variant="h5" component="p" sx={{ mt: 0.5, opacity: 0.92 }}>
+          <Typography variant="h5" component="p" color="primary" sx={{ mt: 0.5 }}>
             Middle C# / .NET Developer
           </Typography>
           <Typography sx={{ mt: 2, maxWidth: 680, fontSize: "1.05rem" }}>
@@ -62,18 +64,17 @@ export default function Home() {
               component={RouterLink}
               to="/toolsnap#source-code"
               startIcon={<CodeIcon />}
-              sx={{ bgcolor: "#fff", color: "#1e2a78", "&:hover": { bgcolor: "#e8ebff" } }}
             >
               ToolSnap source code
             </Button>
-            <Button variant="outlined" size="large" component="a" href="https://github.com/DavydShmyhelskyi" target="_blank" rel="noreferrer" startIcon={<GitHubIcon />} sx={{ color: "#fff", borderColor: "rgba(255,255,255,0.7)" }}>
+            <Button variant="outlined" size="large" component="a" href="https://github.com/DavydShmyhelskyi" target="_blank" rel="noreferrer" startIcon={<GitHubIcon />}>
               GitHub
             </Button>
-            <Button variant="outlined" size="large" component="a" href="https://www.linkedin.com/in/david-shmyhelskyi-705764344" target="_blank" rel="noreferrer" startIcon={<LinkedInIcon />} sx={{ color: "#fff", borderColor: "rgba(255,255,255,0.7)" }}>
+            <Button variant="outlined" size="large" component="a" href="https://www.linkedin.com/in/david-shmyhelskyi-705764344" target="_blank" rel="noreferrer" startIcon={<LinkedInIcon />}>
               LinkedIn
             </Button>
             {/* TODO(Давид): додати посилання на Telegram, у поточному сайті його немає */}
-            <Button variant="outlined" size="large" component="a" href="https://drive.google.com/file/d/1JeRMymfvO30xPKnvrfzC3t29kAfSKG9G/view?usp=drive_link" target="_blank" rel="noreferrer" startIcon={<DescriptionOutlinedIcon />} sx={{ color: "#fff", borderColor: "rgba(255,255,255,0.7)" }}>
+            <Button variant="outlined" size="large" component="a" href="https://drive.google.com/file/d/1JeRMymfvO30xPKnvrfzC3t29kAfSKG9G/view?usp=drive_link" target="_blank" rel="noreferrer" startIcon={<DescriptionOutlinedIcon />}>
               CV (PDF)
             </Button>
           </Stack>
