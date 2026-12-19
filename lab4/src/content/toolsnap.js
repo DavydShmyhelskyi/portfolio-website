@@ -103,15 +103,15 @@ export const adminShots = [
 ];
 
 export const mobileShots = [
-  { file: "mobile-01-home.png", alt: "Mobile app home screen with main actions", caption: "Home screen: take, return, transfer and vehicles." },
-  { file: "mobile-02-my-tools.png", alt: "List of tools currently held by the worker", caption: "My tools: what is currently on the worker's hands." },
-  { file: "mobile-03-take-capture.png", alt: "Camera screen while taking photos of a tool", caption: "Taking a tool: photo capture with a quality check." },
-  { file: "mobile-04-confirm-detection.png", alt: "Screen that confirms the recognized tool", caption: "Confirming the tool recognized by Gemini before the action is saved." },
-  { file: "mobile-05-return.png", alt: "Return tool screen with a location and photos", caption: "Returning a tool to a location with photo evidence." },
-  { file: "mobile-06-damage-report.png", alt: "Damage report form with photos", caption: "Reporting damage with photos and a description." },
-  { file: "mobile-07-map.png", alt: "Map with locations and the device position", caption: "Map of locations and the current position." },
-  { file: "mobile-08-pin-lock.png", alt: "PIN entry screen with a biometric button", caption: "Local PIN lock with biometric unlock." },
-  { file: "mobile-09-offline-queue.png", alt: "Queue of actions waiting to be sent", caption: "Actions made without a connection wait in a queue and are sent later." },
+  { file: "mobile-01-home.png", alt: "Mobile app home screen with two actions: take a tool and return a tool", caption: "Home: take or return a tool." },
+  { file: "mobile-02-my-tools.png", alt: "My tools screen with the total value of tools in hand and a list", caption: "My tools: what the worker holds now, with a tab for transfers." },
+  { file: "mobile-03-take-capture.png", alt: "Take tool screen with a camera button and a disabled recognize button", caption: "Take a tool: photograph it, then recognize it or pick it manually." },
+  { file: "mobile-04-photo-required.png", alt: "Return screen with a message that a photo must be taken first", caption: "A photo is required before the action can continue." },
+  { file: "mobile-05-map.png", alt: "Map with markers of tool storage locations", caption: "Map of locations." },
+  { file: "mobile-06-vehicles.png", alt: "Fleet screen with a vehicle and actions: refuel, report damage, transfer, return", caption: "Fleet: refuelling, damage report, transfer and return of a vehicle." },
+  { file: "mobile-07-history.png", alt: "History of actions with takes, returns and transfers and their statuses", caption: "History of takes, returns and transfers with their statuses." },
+  { file: "mobile-08-pin-lock.png", alt: "PIN code lock screen with a numeric keypad", caption: "Local PIN lock that opens the app." },
+  { file: "mobile-09-notifications.png", alt: "Notifications list with two incoming transfer requests", caption: "Notifications: incoming transfer requests." },
 ];
 
 export const status = {

@@ -169,6 +169,9 @@ export default function ToolSnap() {
       </Section>
 
       <Section id="usage-examples" title="Usage examples">
+        <Typography variant="body2" color="text.secondary" sx={{ mb: 1 }}>
+          Screenshots show demo data with fictional people. The admin panel is in English; the mobile app is in Ukrainian and was captured on an Android emulator.
+        </Typography>
         {!hasShots && (
           <Typography color="text.secondary">Screenshots are being added.</Typography>
         )}
