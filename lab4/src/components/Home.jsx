@@ -70,7 +70,7 @@ export default function Home() {
             <Button variant="outlined" size="large" component="a" href="https://github.com/DavydShmyhelskyi" target="_blank" rel="noreferrer" startIcon={<GitHubIcon />}>
               GitHub
             </Button>
-            <Button variant="outlined" size="large" component="a" href="https://www.linkedin.com/in/david-shmyhelskyi-705764344" target="_blank" rel="noreferrer" startIcon={<LinkedInIcon />}>
+            <Button variant="outlined" size="large" component="a" href="https://www.linkedin.com/in/davyd-shmyhelskyi-705764344/" target="_blank" rel="noreferrer" startIcon={<LinkedInIcon />}>
               LinkedIn
             </Button>
             {/* TODO(Давид): додати посилання на Telegram, у поточному сайті його немає */}
