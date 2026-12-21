@@ -74,7 +74,7 @@ export default function Home() {
               LinkedIn
             </Button>
             {/* TODO(Давид): додати посилання на Telegram, у поточному сайті його немає */}
-            <Button variant="outlined" size="large" component="a" href="https://drive.google.com/file/d/1JeRMymfvO30xPKnvrfzC3t29kAfSKG9G/view?usp=drive_link" target="_blank" rel="noreferrer" startIcon={<DescriptionOutlinedIcon />}>
+            <Button variant="outlined" size="large" component="a" href="https://drive.google.com/file/d/1IMVmvxOpiPRh-17dQ8MSEvHnfqpnvFJG/view?usp=sharing" target="_blank" rel="noreferrer" startIcon={<DescriptionOutlinedIcon />}>
               CV (PDF)
             </Button>
           </Stack>
