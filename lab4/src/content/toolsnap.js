@@ -7,7 +7,7 @@ export const repos = [
     name: "ToolSnap.Server",
     url: `${GITHUB_PROFILE}/ToolSnap.Server`,
     tag: "ASP.NET Core · .NET 10",
-    what: "API, background workers (detection, notifications), PostgreSQL migrations, Docker Compose, 432 integration tests, architecture and API docs.",
+    what: "API, background workers (detection, notifications), PostgreSQL migrations, Docker Compose, integration tests on a real PostgreSQL, architecture and API docs.",
   },
   {
     name: "ToolSnap.AdminReact",
@@ -21,9 +21,17 @@ export const repos = [
     tag: "Flutter · Android",
     what: "Mobile app for workers: camera, QR labels, geolocation, local PIN lock, offline queue, push notifications.",
   },
+  {
+    name: "ToolSnap.Demo",
+    url: `${GITHUB_PROFILE}/ToolSnap.Demo`,
+    tag: "JavaScript · Flutter web",
+    what: "The real panel and app in the browser with invented data; an in-memory server checked against recorded API responses.",
+  },
 ];
 
 export const githubProfile = GITHUB_PROFILE;
+
+export const demoUrl = "https://davydshmyhelskyi.github.io/ToolSnap.Demo/";
 
 export const stack = [
   {
@@ -75,7 +83,7 @@ export const decisions = [
   },
   {
     title: "Tool recognition goes through a queue and a separate worker",
-    why: "The API enqueues a job in PostgreSQL (FOR UPDATE SKIP LOCKED) and waits briefly for the result. The worker owns the paid, slow, unreliable call: it caps parallel calls, backs off when Gemini is overloaded, reuses identical results and can restart without touching the API. The API enforces a daily limit per company. Push notifications use the same pattern (an outbox table). Only the on-demand comparison of damage photos is called directly by the API.",
+    why: "The API enqueues a job in PostgreSQL (FOR UPDATE SKIP LOCKED) and waits briefly for the result. The worker owns the paid, slow, unreliable call: it caps parallel calls, backs off when Gemini is overloaded, reuses identical results and can restart without touching the API. The API enforces a daily limit per company. Push notifications use the same pattern (an outbox table). Comparisons of photos (on demand and after each take or return) are called by the API itself.",
   },
   {
     title: "Changes in one company go one at a time",
@@ -122,7 +130,8 @@ export const mobileShots = [
 export const status = {
   works: [
     "Taking, returning and transferring tools with photos, location and timestamp",
-    "Photo recognition through Gemini with a review queue for mismatches (real Gemini calls checked on an earlier build); QR labels as a way without AI",
+    "Photo recognition through Gemini with a review queue for mismatches (real Gemini calls checked on an earlier build); optional QR labels as a way without AI",
+    "After each take and return the server checks the photos: another tool or new damage goes to an administrator, nothing is blocked (real Gemini not verified on the latest version)",
     "Damage reports with before and after photos, worker liabilities, overdue report",
     "Fleet module: vehicles, trailers, fuel logs, maintenance, documents",
     "Optional modules: work time, photo reports, rental",

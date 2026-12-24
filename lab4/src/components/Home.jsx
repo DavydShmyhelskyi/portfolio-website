@@ -4,11 +4,12 @@ import GitHubIcon from "@mui/icons-material/GitHub";
 import LinkedInIcon from "@mui/icons-material/LinkedIn";
 import DescriptionOutlinedIcon from "@mui/icons-material/DescriptionOutlined";
 import CodeIcon from "@mui/icons-material/Code";
+import PlayArrowIcon from "@mui/icons-material/PlayArrow";
 import { Link as RouterLink } from "react-router-dom";
 import myPhoto from "./img/myPhoto.jpg";
 import usePageTitle from "../hooks/usePageTitle";
 import { hardSkills, languages, otherProjects, softSkills } from "../content/portfolio";
-import { repos } from "../content/toolsnap";
+import { demoUrl, repos } from "../content/toolsnap";
 
 const sectionSx = { mt: 7, scrollMarginTop: 96 };
 
@@ -66,6 +67,9 @@ export default function Home() {
               startIcon={<CodeIcon />}
             >
               ToolSnap source code
+            </Button>
+            <Button variant="contained" size="large" component="a" href={demoUrl} target="_blank" rel="noreferrer" startIcon={<PlayArrowIcon />}>
+              Try the live demo
             </Button>
             <Button variant="outlined" size="large" component="a" href="https://github.com/DavydShmyhelskyi" target="_blank" rel="noreferrer" startIcon={<GitHubIcon />}>
               GitHub

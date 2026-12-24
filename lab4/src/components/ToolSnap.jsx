@@ -1,10 +1,11 @@
 import { Box, Button, Link, Paper, Table, TableBody, TableCell, TableContainer, TableHead, TableRow, Typography } from "@mui/material";
 import GitHubIcon from "@mui/icons-material/GitHub";
+import PlayArrowIcon from "@mui/icons-material/PlayArrow";
 import ArchitectureDiagram from "./ArchitectureDiagram";
 import Gallery from "./Gallery";
 import usePageTitle from "../hooks/usePageTitle";
 import useScrollToHash from "../hooks/useScrollToHash";
-import { adminShots, decisions, githubProfile, mobileShots, repos, stack, status } from "../content/toolsnap";
+import { adminShots, decisions, demoUrl, githubProfile, mobileShots, repos, stack, status } from "../content/toolsnap";
 import { visibleShots } from "../content/screenshots";
 
 const sections = [
@@ -45,6 +46,9 @@ export default function ToolSnap() {
       <Typography variant="subtitle1" color="text.secondary" sx={{ mt: 1 }}>
         Inventory system for tools and vehicles: server, admin panel and mobile app.
       </Typography>
+      <Button variant="contained" size="large" component="a" href={demoUrl} target="_blank" rel="noreferrer" startIcon={<PlayArrowIcon />} sx={{ mt: 2 }}>
+        Try the live demo
+      </Button>
 
       <Box component="nav" aria-label="ToolSnap sections" sx={{ mt: 2, display: "flex", flexWrap: "wrap", gap: 2 }}>
         {sections.map(([id, label]) => (
@@ -55,7 +59,7 @@ export default function ToolSnap() {
       </Box>
 
       <Section id="source-code" title="Source code">
-        <Box sx={{ display: "grid", gap: 2, gridTemplateColumns: { xs: "1fr", md: "repeat(3, 1fr)" } }}>
+        <Box sx={{ display: "grid", gap: 2, gridTemplateColumns: { xs: "1fr", sm: "repeat(2, 1fr)", lg: "repeat(4, 1fr)" } }}>
           {repos.map((r) => (
             <Paper key={r.name} variant="outlined" sx={{ p: 2.5, display: "flex", flexDirection: "column", borderColor: "primary.main", borderWidth: 2 }}>
               <Typography variant="h6" component="h3">
@@ -76,7 +80,7 @@ export default function ToolSnap() {
           ))}
         </Box>
         <Typography variant="body2" color="text.secondary" sx={{ mt: 2 }}>
-          All three repositories are public. More of my code is on{" "}
+          All four repositories are public. More of my code is on{" "}
           <Link href={githubProfile} target="_blank" rel="noreferrer">
             my GitHub profile
           </Link>
