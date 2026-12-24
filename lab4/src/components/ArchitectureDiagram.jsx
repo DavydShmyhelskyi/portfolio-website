@@ -71,7 +71,7 @@ export default function ArchitectureDiagram() {
         </Row>
         <Link>external services</Link>
         <Row>
-          <Node title="Gemini API" tone="external">Recognizes tools on photos.</Node>
+          <Node title="Gemini API" tone="external">Recognizes tools on photos; compares damage photos on request from the API.</Node>
           <Node title="Firebase FCM" tone="external">Delivers push notifications to the phone.</Node>
         </Row>
       </Box>
@@ -82,7 +82,7 @@ export default function ArchitectureDiagram() {
         color="text.secondary"
         sx={{ mt: 1.5 }}
       >
-        Text version: the mobile app and the admin panel talk to one API. The API stores data in PostgreSQL and photos on disk. Two background workers read queue tables in the same database: one calls Gemini, the other sends push messages through FCM. For local development the workers can also run inside the API process.
+        Text version: the mobile app and the admin panel talk to one API. The API stores data in PostgreSQL and photos on disk. Two background workers read queue tables in the same database: one calls Gemini to recognize tools, the other sends push messages through FCM. The API itself calls Gemini only to compare damage photos on request. For local development the workers can also run inside the API process.
       </Typography>
     </Box>
   );

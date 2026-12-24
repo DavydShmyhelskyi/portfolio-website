@@ -27,7 +27,7 @@ function Placeholder({ file, phone }) {
 
 function Shot({ shot, phone }) {
   const src = urlFor(shot.file);
-  const dims = phone ? { width: 1080, height: 2400 } : { width: 1440, height: 900 };
+  const dims = phone ? { width: 617, height: 1371 } : { width: 1440, height: 900 };
 
   return (
     <Box component="figure" sx={{ m: 0 }}>

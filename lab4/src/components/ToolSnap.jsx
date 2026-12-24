@@ -87,17 +87,16 @@ export default function ToolSnap() {
       <Section id="overview" title="Overview">
         <Box sx={{ maxWidth: 820 }}>
           <Typography paragraph>
-            ToolSnap tracks who holds which tool or vehicle. It is built for construction companies, mainly power and petrol tools and transport. A worker issues, returns or transfers an item in the mobile app and confirms it with photos, so the company has a record of every handover instead of paper lists.
+            ToolSnap is a joint project: I build it together with my friend Bohdan Olenin.
+          </Typography>
+          <Typography paragraph>
+            ToolSnap tracks who holds which tool or vehicle. It is built for construction companies, mainly power and petrol tools and transport. A worker takes or returns an item in the mobile app with photos, and in a transfer the recipient confirms with photos, so the company has a record of every handover instead of paper lists.
           </Typography>
           <Typography paragraph>
             Photos are recognized by Gemini and compared with the item the worker chose. The server also checks where the action happened. Doubtful cases are not blocked: they are collected as attention flags for an administrator.
           </Typography>
           <Typography paragraph>
-            Access is role based (owner, administrator, worker) and company data is isolated, which is covered by integration tests.
-          </Typography>
-          {/* TODO(Давид): підтвердити формулювання */}
-          <Typography paragraph>
-            The server and the admin panel were developed together with Bohdan Olenin.
+            Access is role based (owner, administrator, worker, app developer) and company data is isolated, which is covered by integration tests.
           </Typography>
         </Box>
       </Section>
@@ -166,7 +165,7 @@ export default function ToolSnap() {
 
       <Section id="usage-examples" title="Usage examples">
         <Typography variant="body2" color="text.secondary" sx={{ mb: 1 }}>
-          Screenshots show demo data with fictional people. The admin panel is in English; the mobile app (Ukrainian and English UI) is shown in Ukrainian, captured on an Android emulator.
+          Screenshots show demo data with fictional people. Both the panel and the app have Ukrainian and English interfaces; names entered by users stay in Ukrainian. The app was captured on an Android emulator.
         </Typography>
         {!hasShots && (
           <Typography color="text.secondary">Screenshots are being added.</Typography>

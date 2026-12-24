@@ -54,7 +54,7 @@ export default function Home() {
             Middle C# / .NET Developer
           </Typography>
           <Typography sx={{ mt: 2, maxWidth: 680, fontSize: "1.05rem" }}>
-            I am a back-end developer at IT-Enterprise, where I write server-side business logic in C# and T-SQL for MASTER, the company's ERP product, including its MASTER: Agro edition. Outside of work I build ToolSnap, a tool and vehicle inventory system with an ASP.NET Core server, a React admin panel and a Flutter mobile app. I study Computer Science at the National University of Ostroh Academy.
+            I am a back-end developer at IT-Enterprise, where I write server-side business logic in C# and T-SQL for MASTER, the company's ERP product, including its MASTER: Agro edition. Outside of work a friend and I build ToolSnap, a tool and vehicle inventory system with an ASP.NET Core server, a React admin panel and a Flutter mobile app. I study Computer Science at the National University of Ostroh Academy.
           </Typography>
 
           <Stack component="nav" aria-label="Profiles" direction="row" useFlexGap flexWrap="wrap" spacing={1.5} sx={{ mt: 3 }}>
