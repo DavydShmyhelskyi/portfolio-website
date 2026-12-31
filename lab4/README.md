@@ -19,7 +19,7 @@ npm run preview   # serve the production build
 | Route | Content |
 |---|---|
 | `/` | Introduction, links, hard and soft skills, projects |
-| `/experience` | Work experience and education |
+| `/experience` | Work experience, recommendation letter and education |
 | `/toolsnap` | ToolSnap: source code, overview, architecture, tech stack, key decisions, usage examples, status |
 | `/todo-list` | Early lab exercise, not linked from the navigation |
 
