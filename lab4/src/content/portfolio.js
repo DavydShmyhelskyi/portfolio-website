@@ -107,6 +107,16 @@ export const cases = [
   },
 ];
 
+// Рекомендаційний лист (оригінал українською, у public/). Цитата — переклад останнього абзацу листа.
+export const recommendation = {
+  quote:
+    "I recommend Davyd without reservation as a developer who can be trusted not only with individual tasks, but also with independent work on an entire functional module.",
+  author: "Yurii Stanishchuk",
+  role: "Team Lead, AS-DEV, IT-Enterprise",
+  date: "December 2026",
+  file: "recommendation-it-enterprise.pdf",
+};
+
 export const howIWork = [
   "Large rename migration: moved a module's C# code and database metadata to a new naming scheme using mapping tables, without touching names that were not in the mapping.",
   "Performance and compatibility: batch inserts instead of row-by-row, code that stays compatible with .NET Framework 4.6.",

@@ -1,7 +1,8 @@
-import { Box, Chip, Paper, Stack, Typography } from "@mui/material";
+import { Box, Button, Chip, Paper, Stack, Typography } from "@mui/material";
+import DescriptionOutlinedIcon from "@mui/icons-material/DescriptionOutlined";
 import usePageTitle from "../hooks/usePageTitle";
 import useScrollToHash from "../hooks/useScrollToHash";
-import { cases, howIWork } from "../content/portfolio";
+import { cases, howIWork, recommendation } from "../content/portfolio";
 
 const tech = ["C#", ".NET Framework", "T-SQL", "SQL Server"];
 
@@ -32,6 +33,34 @@ export default function Experience() {
           I work on MASTER, an ERP product by IT-Enterprise, including its MASTER: Agro edition for agribusiness. I write server-side business logic: documents, screens, data imports and statutory reports. The work is reviewed by a mentor and delivered through the team's version control and release process.
         </Typography>
       </Paper>
+
+      <Box id="recommendation" component="section" aria-labelledby="recommendation-title" sx={{ mt: 5, scrollMarginTop: 96 }}>
+        <Typography id="recommendation-title" variant="h5" component="h2" gutterBottom>
+          Recommendation
+        </Typography>
+        <Paper variant="outlined" component="figure" sx={{ m: 0, p: { xs: 3, md: 4 } }}>
+          <Typography component="blockquote" sx={{ m: 0, fontSize: "1.1rem" }}>
+            “{recommendation.quote}”
+          </Typography>
+          <Box component="figcaption" sx={{ mt: 2 }}>
+            <Typography fontWeight={600}>{recommendation.author}</Typography>
+            <Typography variant="body2" color="text.secondary">
+              {recommendation.role} · {recommendation.date} · translated from Ukrainian
+            </Typography>
+          </Box>
+          <Button
+            variant="outlined"
+            component="a"
+            href={`${import.meta.env.BASE_URL}${recommendation.file}`}
+            target="_blank"
+            rel="noreferrer"
+            startIcon={<DescriptionOutlinedIcon />}
+            sx={{ mt: 2 }}
+          >
+            Read the letter (PDF, in Ukrainian)
+          </Button>
+        </Paper>
+      </Box>
 
       <Box component="section" aria-labelledby="cases" sx={{ mt: 5 }}>
         <Typography id="cases" variant="h5" component="h2" gutterBottom>
